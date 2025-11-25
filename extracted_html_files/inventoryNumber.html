@@ -1,0 +1,916 @@
+<div class="ns-support-ga">
+<h1 class="swagger-summary-tag" data-traverse-target="tag-inventoryNumber" id="tag-inventoryNumber">inventoryNumber</h1>
+<div class="operation panel" data-traverse-target="operation--inventoryNumber-get" id="operation--inventoryNumber-get">
+<!-- <section class="operation-tags row"> -->
+<!-- <div class="doc-copy"> -->
+<div class="operation-tags">
+<a class="label" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#tag-inventoryNumber">inventoryNumber</a>
+</div>
+<!-- </div> -->
+<!-- </section> -->
+<h2 class="operation-title">
+<span class="operation-summary">Get list of records.</span>
+</h2>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-operation-path">
+<span class="operation-method">GET</span>
+<span class="operation-path">/inventoryNumber</span>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-request-params">
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">Prefer:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">respond-async</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>The server behavior requested by the client. Use 'respond-async' to execute the request asynchronously. If the request is executed asynchronously, 'Preference-applied: respond-async' is returned in the response.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-Idempotency-Key:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>A user-defined unique idempotency key that is applied to every asynchronous requests to ensure that the request is executed only once. Only one request can be executed with every unique idempotency key. Use UUID in string format as defined by RFC 4122. If the request is executed synchronously, this value is ignored.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">q:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>The search query that is used to filter results.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">limit:
+<span class="prop-type">
+<span class="json-property-type">integer</span>
+<span class="json-property-format">(int32)</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">1000</span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>The limit used to specify the number of results on a single page.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">offset:
+<span class="prop-type">
+<span class="json-property-type">integer</span>
+<span class="json-property-format">(int32)</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">0</span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>The offset used for selecting a specific page of results.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-responses">
+<p>
+<span class="default-label">application/vnd.oracle.resource+json; type=collection</span>
+<span class="default-label">application/vnd.oracle.resource+json; type=error</span>
+</p>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">200 OK</div>
+<div class="prop-ref">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/inventoryNumberCollection">inventoryNumberCollection</a>
+</div>
+<!-- <span class="swagger-global"></span> <span class="json-schema-reference"><a href=""></a></span> -->
+</div>
+<div class="prop-value">
+<p>List of records.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">default </div>
+<div class="prop-ref">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/nsError">nsError</a>
+</div>
+<!-- <span class="swagger-global"></span> <span class="json-schema-reference"><a href=""></a></span> -->
+</div>
+<div class="prop-value">
+<p>Error response.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="operation panel" data-traverse-target="operation--inventoryNumber-post" id="operation--inventoryNumber-post">
+<!-- <section class="operation-tags row"> -->
+<!-- <div class="doc-copy"> -->
+<div class="operation-tags">
+<a class="label" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#tag-inventoryNumber">inventoryNumber</a>
+</div>
+<!-- </div> -->
+<!-- </section> -->
+<h2 class="operation-title">
+<span class="operation-summary">Insert record.</span>
+</h2>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-operation-path">
+<span class="operation-method">POST</span>
+<span class="operation-path">/inventoryNumber</span>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-request-body">
+<div class="prop-row">
+<div class="prop-name">
+<div class="swagger-request-model">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/inventoryNumber">inventoryNumber</a>
+</div>
+</div>
+<div class="prop-value columns small-6">
+<!-- <div class="swagger-request-description"> -->
+<p>Request body.</p>
+<!-- </div> -->
+</div>
+</div>
+</section>
+<section class="swagger-request-params">
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">Prefer:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">respond-async</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>The server behavior requested by the client. Use 'respond-async' to execute the request asynchronously. If the request is executed asynchronously, 'Preference-applied: respond-async' is returned in the response.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-Idempotency-Key:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>A user-defined unique idempotency key that is applied to every asynchronous requests to ensure that the request is executed only once. Only one request can be executed with every unique idempotency key. Use UUID in string format as defined by RFC 4122. If the request is executed synchronously, this value is ignored.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">replace:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>The names of sublists on this record. All sublist lines will be replaced with lines specified in the request. The names are delimited by comma.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-PropertyNameValidation:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">Error</span> ,
+<span class="json-property-enum-item">Warning</span> ,
+<span class="json-property-enum-item">Ignore</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">Warning</span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>Sets the strictness of property name validation.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-PropertyValueValidation:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">Error</span> ,
+<span class="json-property-enum-item">Warning</span> ,
+<span class="json-property-enum-item">Ignore</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">Error</span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>Sets the strictness of property value validation.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-responses">
+<p>
+<span class="default-label">application/vnd.oracle.resource+json; type=error</span>
+</p>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">204 No Content</div>
+</div>
+<div class="prop-value">
+<p>Inserted record.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">default </div>
+<div class="prop-ref">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/nsError">nsError</a>
+</div>
+<!-- <span class="swagger-global"></span> <span class="json-schema-reference"><a href=""></a></span> -->
+</div>
+<div class="prop-value">
+<p>Error response.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="operation panel" data-traverse-target="operation--inventoryNumber--id--delete" id="operation--inventoryNumber--id--delete">
+<!-- <section class="operation-tags row"> -->
+<!-- <div class="doc-copy"> -->
+<div class="operation-tags">
+<a class="label" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#tag-inventoryNumber">inventoryNumber</a>
+</div>
+<!-- </div> -->
+<!-- </section> -->
+<h2 class="operation-title">
+<span class="operation-summary">Remove record.</span>
+</h2>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-operation-path">
+<span class="operation-method">DELETE</span>
+<span class="operation-path">/inventoryNumber/{id}</span>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-request-params">
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">Prefer:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">respond-async</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>The server behavior requested by the client. Use 'respond-async' to execute the request asynchronously. If the request is executed asynchronously, 'Preference-applied: respond-async' is returned in the response.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-Idempotency-Key:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>A user-defined unique idempotency key that is applied to every asynchronous requests to ensure that the request is executed only once. Only one request can be executed with every unique idempotency key. Use UUID in string format as defined by RFC 4122. If the request is executed synchronously, this value is ignored.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">id:
+<span class="prop-type">
+<span class="json-property-type">integer</span>
+<span class="json-property-format">(int32)</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<span class="json-property-required"></span>
+<div class="prop-subtitle"> in path </div>
+</div>
+<div class="prop-value">
+<p>Internal identifier.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-responses">
+<p>
+<span class="default-label">application/vnd.oracle.resource+json; type=error</span>
+</p>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">204 No Content</div>
+</div>
+<div class="prop-value">
+<p>Removed record.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">default </div>
+<div class="prop-ref">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/nsError">nsError</a>
+</div>
+<!-- <span class="swagger-global"></span> <span class="json-schema-reference"><a href=""></a></span> -->
+</div>
+<div class="prop-value">
+<p>Error response.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="operation panel" data-traverse-target="operation--inventoryNumber--id--get" id="operation--inventoryNumber--id--get">
+<!-- <section class="operation-tags row"> -->
+<!-- <div class="doc-copy"> -->
+<div class="operation-tags">
+<a class="label" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#tag-inventoryNumber">inventoryNumber</a>
+</div>
+<!-- </div> -->
+<!-- </section> -->
+<h2 class="operation-title">
+<span class="operation-summary">Get record.</span>
+</h2>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-operation-path">
+<span class="operation-method">GET</span>
+<span class="operation-path">/inventoryNumber/{id}</span>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-request-params">
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">Prefer:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">respond-async</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>The server behavior requested by the client. Use 'respond-async' to execute the request asynchronously. If the request is executed asynchronously, 'Preference-applied: respond-async' is returned in the response.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-Idempotency-Key:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>A user-defined unique idempotency key that is applied to every asynchronous requests to ensure that the request is executed only once. Only one request can be executed with every unique idempotency key. Use UUID in string format as defined by RFC 4122. If the request is executed synchronously, this value is ignored.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">id:
+<span class="prop-type">
+<span class="json-property-type">integer</span>
+<span class="json-property-format">(int32)</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<span class="json-property-required"></span>
+<div class="prop-subtitle"> in path </div>
+</div>
+<div class="prop-value">
+<p>Internal identifier.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">expandSubResources:
+<span class="prop-type">
+<span class="json-property-type">boolean</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">false</span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>Set to 'true' to automatically expand all sublists, sublist lines, and subrecords on this record.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">simpleEnumFormat:
+<span class="prop-type">
+<span class="json-property-type">boolean</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">false</span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>Set to true to return enumeration values in a format that only shows the internal ID value.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">fields:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>The names of the fields and sublists on the record. Only the selected fields and sublists will be returned in the response.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-responses">
+<p>
+<span class="default-label">application/vnd.oracle.resource+json; type=singular</span>
+<span class="default-label">application/vnd.oracle.resource+json; type=error</span>
+</p>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">200 OK</div>
+<div class="prop-ref">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/inventoryNumber">inventoryNumber</a>
+</div>
+<!-- <span class="swagger-global"></span> <span class="json-schema-reference"><a href=""></a></span> -->
+</div>
+<div class="prop-value">
+<p>Retrieved record.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">default </div>
+<div class="prop-ref">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/nsError">nsError</a>
+</div>
+<!-- <span class="swagger-global"></span> <span class="json-schema-reference"><a href=""></a></span> -->
+</div>
+<div class="prop-value">
+<p>Error response.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="operation panel" data-traverse-target="operation--inventoryNumber--id--patch" id="operation--inventoryNumber--id--patch">
+<!-- <section class="operation-tags row"> -->
+<!-- <div class="doc-copy"> -->
+<div class="operation-tags">
+<a class="label" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#tag-inventoryNumber">inventoryNumber</a>
+</div>
+<!-- </div> -->
+<!-- </section> -->
+<h2 class="operation-title">
+<span class="operation-summary">Update record.</span>
+</h2>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-operation-path">
+<span class="operation-method">PATCH</span>
+<span class="operation-path">/inventoryNumber/{id}</span>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-request-body">
+<div class="prop-row">
+<div class="prop-name">
+<div class="swagger-request-model">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/inventoryNumber">inventoryNumber</a>
+</div>
+</div>
+<div class="prop-value columns small-6">
+<!-- <div class="swagger-request-description"> -->
+<p>Request body.</p>
+<!-- </div> -->
+</div>
+</div>
+</section>
+<section class="swagger-request-params">
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">Prefer:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">respond-async</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>The server behavior requested by the client. Use 'respond-async' to execute the request asynchronously. If the request is executed asynchronously, 'Preference-applied: respond-async' is returned in the response.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-Idempotency-Key:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>A user-defined unique idempotency key that is applied to every asynchronous requests to ensure that the request is executed only once. Only one request can be executed with every unique idempotency key. Use UUID in string format as defined by RFC 4122. If the request is executed synchronously, this value is ignored.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">id:
+<span class="prop-type">
+<span class="json-property-type">integer</span>
+<span class="json-property-format">(int32)</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<span class="json-property-required"></span>
+<div class="prop-subtitle"> in path </div>
+</div>
+<div class="prop-value">
+<p>Internal identifier.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-PropertyNameValidation:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">Error</span> ,
+<span class="json-property-enum-item">Warning</span> ,
+<span class="json-property-enum-item">Ignore</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">Warning</span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>Sets the strictness of property name validation.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-PropertyValueValidation:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">Error</span> ,
+<span class="json-property-enum-item">Warning</span> ,
+<span class="json-property-enum-item">Ignore</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">Error</span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>Sets the strictness of property value validation.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">replace:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>The names of sublists on this record. All sublist lines will be replaced with lines specified in the request. The names are delimited by comma.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">replaceSelectedFields:
+<span class="prop-type">
+<span class="json-property-type">boolean</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">false</span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>If set to 'true', all fields that should be deleted in the update request, including body fields, must be included in the 'replace' query parameter.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-responses">
+<p>
+<span class="default-label">application/vnd.oracle.resource+json; type=error</span>
+</p>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">204 No Content</div>
+</div>
+<div class="prop-value">
+<p>Updated record.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">default </div>
+<div class="prop-ref">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/nsError">nsError</a>
+</div>
+<!-- <span class="swagger-global"></span> <span class="json-schema-reference"><a href=""></a></span> -->
+</div>
+<div class="prop-value">
+<p>Error response.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+<div class="operation panel" data-traverse-target="operation--inventoryNumber--id--put" id="operation--inventoryNumber--id--put">
+<!-- <section class="operation-tags row"> -->
+<!-- <div class="doc-copy"> -->
+<div class="operation-tags">
+<a class="label" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#tag-inventoryNumber">inventoryNumber</a>
+</div>
+<!-- </div> -->
+<!-- </section> -->
+<h2 class="operation-title">
+<span class="operation-summary">Insert or update record.</span>
+</h2>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-operation-path">
+<span class="operation-method">PUT</span>
+<span class="operation-path">/inventoryNumber/{id}</span>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-request-body">
+<div class="prop-row">
+<div class="prop-name">
+<div class="swagger-request-model">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/inventoryNumber">inventoryNumber</a>
+</div>
+</div>
+<div class="prop-value columns small-6">
+<!-- <div class="swagger-request-description"> -->
+<p>Request body.</p>
+<!-- </div> -->
+</div>
+</div>
+</section>
+<section class="swagger-request-params">
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">Prefer:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">respond-async</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>The server behavior requested by the client. Use 'respond-async' to execute the request asynchronously. If the request is executed asynchronously, 'Preference-applied: respond-async' is returned in the response.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-Idempotency-Key:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>A user-defined unique idempotency key that is applied to every asynchronous requests to ensure that the request is executed only once. Only one request can be executed with every unique idempotency key. Use UUID in string format as defined by RFC 4122. If the request is executed synchronously, this value is ignored.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">id:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<span class="json-property-required"></span>
+<div class="prop-subtitle"> in path </div>
+</div>
+<div class="prop-value">
+<p>External identifier.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-PropertyNameValidation:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">Error</span> ,
+<span class="json-property-enum-item">Warning</span> ,
+<span class="json-property-enum-item">Ignore</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">Warning</span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>Sets the strictness of property name validation.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">X-NetSuite-PropertyValueValidation:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-enum">
+<span class="json-property-enum-item">Error</span> ,
+<span class="json-property-enum-item">Warning</span> ,
+<span class="json-property-enum-item">Ignore</span>
+</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">Error</span>
+</span>
+</div>
+<div class="prop-subtitle"> in header </div>
+</div>
+<div class="prop-value">
+<p>Sets the strictness of property value validation.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">replace:
+<span class="prop-type">
+<span class="json-property-type">string</span>
+<span class="json-property-range" title="Value limits"></span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>The names of sublists on this record. All sublist lines will be replaced with lines specified in the request. The names are delimited by comma.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">replaceSelectedFields:
+<span class="prop-type">
+<span class="json-property-type">boolean</span>
+<span class="json-property-range" title="Value limits"></span>
+<span class="json-property-default-value" title="Default value">false</span>
+</span>
+</div>
+<div class="prop-subtitle"> in query </div>
+</div>
+<div class="prop-value">
+<p>If set to 'true', all fields that should be deleted in the update request, including body fields, must be included in the 'replace' query parameter.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+<div class="doc-row">
+<div class="doc-copy">
+<section class="swagger-responses">
+<p>
+<span class="default-label">application/vnd.oracle.resource+json; type=error</span>
+</p>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">204 No Content</div>
+</div>
+<div class="prop-value">
+<p>Upserted record.</p>
+</div>
+</div>
+<div class="prop-row prop-group">
+<div class="prop-name">
+<div class="prop-title">default </div>
+<div class="prop-ref">
+<a class="json-schema-ref" href="https://system.netsuite.com/help/helpcenter/en_US/APIs/REST_API_Browser/record/v1/2025.2/index.html#/definitions/nsError">nsError</a>
+</div>
+<!-- <span class="swagger-global"></span> <span class="json-schema-reference"><a href=""></a></span> -->
+</div>
+<div class="prop-value">
+<p>Error response.</p>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div>
